@@ -30,6 +30,10 @@ Only approved, current versions should be treated as implementation authority. D
 
 - [Decision Register](business-rules/decision-register.md) — every business and schema decision with status, options, consequences and owner approval. All Milestone 1 decisions are approved; the open items are business rules for later phases.
 
+## Architecture reviews
+
+- [PetroCore Supply vs PetroCore Supply V2](architecture/v2-comparison-2026-11-22.md) — read-only engineering comparison: measured metrics, architecture, security, test depth, domain coverage, scorecard and a cross-adoption plan.
+
 ## Active implementation notes
 - [Milestone 1 — Authentication, Tenant Management & Access Control](implementation/milestone-1-auth-tenant-access.md)
 - [Non-Production Supabase Setup Plan](implementation/non-production-supabase-plan.md) — provisioning, verification and backup/restore steps; plan only, nothing executed.

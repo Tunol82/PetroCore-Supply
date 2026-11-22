@@ -157,6 +157,7 @@ Local development and review work now happens on `chore/verification-and-ci-hard
 6. `docs/business-rules/decision-register.md` — unresolved decisions and their approval status.
 7. `docs/implementation/non-production-supabase-plan.md` — provisioning and verification plan; not executed.
 8. `docs/README.md` and root `README.md`.
+9. `docs/architecture/v2-comparison-2026-11-22.md` — read-only comparison with PetroCore Supply V2, including the database-test and invariant recommendations adopted into the roadmap.
 
 The dictionary is a controlled review draft, not final physical-schema approval. The ERD, full v1.1 dictionary, v1.2 amendments, Business Rules & Financial Logic Specification and Technical Blueprint must be reconciled together.
 
